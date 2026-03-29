@@ -131,7 +131,7 @@ def build_figure(win_totals: np.ndarray,
 # ─────────────────────────────────────────────
 # Main
 # ─────────────────────────────────────────────
-OUTPUT_PATH = "sfi_simulation.png"
+OUTPUT_PATH = "cost_simulation.png"
 
 
 def main() -> None:
